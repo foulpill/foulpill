@@ -1,9 +1,6 @@
-<p align="center"><img width="900" height="100" alt="tumblr_92569bc596190d28d2a584a6e1c72871_3202267c_400" src="https://github.com/user-attachments/assets/c65abfb0-3605-4ecd-9b61-4d8a1e240e7e" />
-<p align="center">
-<img width="948" height="745" alt="image-d477-gradientmap pro" src="https://github.com/user-attachments/assets/ed88d61d-20b3-4b20-909a-df7a30b0d720" />
-<p align="center">
-  <img width="300" height="301" alt="tumblr_f0c663a2e5547cb5b3af7a7f327e392a_07b04c07_100" src="https://github.com/user-attachments/assets/a7fa543e-7c64-4b70-b70d-a91e214a4223" />
- &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  
-  <img width="300" height="300" alt="image-688b-gradientmap pro" src="https://github.com/user-attachments/assets/3310c58d-99cd-434e-b563-992fac935832" />
+<p align="center"
+<a href="https://aleealee.atabook.org">ata</a>
+&nbsp; &nbsp;
+<a href="https://tiktok.com/pingstingkawaii_">tiktok</a>
 </p>
-
+<p align="center"> <img width="736" height="414" alt="Untitled70_20261214044358" src="https://github.com/user-attachments/assets/2f7cac51-3e5e-4e55-b756-d012438dc1a4" />
