@@ -1,4 +1,4 @@
-<p align="center"
+<p align="center">
 <a href="https://aleealee.atabook.org">ata</a>
 &nbsp; &nbsp;
 <a href="https://tiktok.com/pingstingkawaii_">tiktok</a>
